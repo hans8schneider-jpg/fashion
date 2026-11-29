@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nuance. | Kalkulačka</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HLAVIČKA A MENU -->
+  <header>
+    <a href="index.html" id="logo">nuance.</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Domů</a></li>
+        <li><a href="moda.html">Móda</a></li>
+        <li><a href="skincare.html">Skincare</a></li>
+        <li><a href="kalkulacka.html" class="aktivni">Kalkulačka</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <p class="podnadpis">Kalkulačka</p>
+      <h1>Kolik stojí tvoje rutina?</h1>
+      <p>
+        Vyplň formulář a zjisti, kolik tě péče o pleť stojí za měsíc i za den.<br>
+        <span id="kodInfo" onmouseover="zadejKod()">Máš slevový kód? Najeď sem myší.</span>
+      </p>
+    </section>
+
+    <section class="dva-sloupce">
+      <img src="https://images.unsplash.com/photo-1741896136777-deb999cab264?w=1200&q=80&auto=format&fit=crop" alt="Skincare produkty">
+      <form>
+        <div class="pole">
+          <label class="popisek" for="jmeno">Jméno</label>
+          <input type="text" id="jmeno" placeholder="např. Hans">
+        </div>
+
+        <div class="pole">
+          <span class="popisek">Typ pleti</span>
+          <input type="radio" name="typ" id="sucha" checked> <label for="sucha">Suchá</label><br>
+          <input type="radio" name="typ" id="mastna"> <label for="mastna">Mastná</label><br>
+          <input type="radio" name="typ" id="smisena"> <label for="smisena">Smíšená</label><br>
+          <input type="radio" name="typ" id="citliva"> <label for="citliva">Citlivá</label>
+        </div>
+
+        <div class="pole">
+          <span class="popisek">Produkty (cena za měsíc)</span>
+          <input type="checkbox" id="cistic"> <label for="cistic">Čisticí gel – 290 Kč</label><br>
+          <input type="checkbox" id="serum"> <label for="serum">Sérum – 450 Kč</label><br>
+          <input type="checkbox" id="krem"> <label for="krem">Hydratační krém – 380 Kč</label><br>
+          <input type="checkbox" id="spf"> <label for="spf">SPF 50 – 320 Kč</label>
+        </div>
+
+        <div class="pole">
+          <label class="popisek" for="mesice">Na kolik měsíců?</label>
+          <input type="number" id="mesice" value="1" min="1" max="12">
+        </div>
+
+        <input type="button" class="tlacitko" value="Spočítat" onclick="spocitat()">
+      </form>
+
+      <div id="vysledek"></div>
+    </section>
+  </main>
+
+
+  <!-- PATIČKA -->
+  <footer>
+    <p class="logo-pata">nuance.</p>
+    <p>Móda · Skincare · Styl<br>Brno, Česká republika</p>
+    <p>© 2026 nuance. – školní projekt · Fotky: Unsplash</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

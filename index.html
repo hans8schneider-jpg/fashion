@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nuance. | Domů</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HLAVIČKA A MENU -->
+  <header>
+    <a href="index.html" id="logo">nuance.</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="aktivni">Domů</a></li>
+        <li><a href="moda.html">Móda</a></li>
+        <li><a href="skincare.html">Skincare</a></li>
+        <li><a href="kalkulacka.html">Kalkulačka</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO – při přejetí myší se spustí prompt -->
+  <div class="hero" onmouseover="pozdrav()">
+    <img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?w=1200&q=80&auto=format&fit=crop" alt="Košile na věšáku">
+    <div class="hero-text">
+      <p class="podnadpis" id="pozdrav">Vítej na nuance.</p>
+      <h1>Less, but<br>better.</h1>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <p class="podnadpis">O magazínu</p>
+      <h2>Styl, který nepotřebuje křičet</h2>
+      <p>
+        nuance. je minimalistický magazín o <span class="zvyrazneni">módě, péči o pleť a osobním stylu</span>.
+        Věříme, že méně je více – kvalitní basic kousky, jednoduchá rutina a sebevědomí.
+      </p>
+    </section>
+
+    <section>
+      <p class="podnadpis">Prozkoumej</p>
+      <div class="karty">
+        <div class="karta">
+          <img src="https://images.unsplash.com/photo-1604882767135-b41fac508fff?w=1200&q=80&auto=format&fit=crop" alt="Kabáty na věšáku">
+          <h3>Móda</h3>
+          <p>Trendy sezóny a capsule wardrobe.</p>
+          <p><a href="moda.html" class="tlacitko">Číst</a></p>
+        </div>
+        <div class="karta">
+          <img src="https://images.unsplash.com/photo-1620917669809-1af0497965de?w=1200&q=80&auto=format&fit=crop" alt="Skincare produkt">
+          <h3>Skincare</h3>
+          <p>Ranní a večerní rutina krok za krokem.</p>
+          <p><a href="skincare.html" class="tlacitko">Číst</a></p>
+        </div>
+        <div class="karta">
+          <img src="https://images.unsplash.com/photo-1764694071462-db50e50a3925?w=1200&q=80&auto=format&fit=crop" alt="Kosmetické lahvičky">
+          <h3>Kalkulačka</h3>
+          <p>Spočítej si, kolik tě stojí tvoje rutina.</p>
+          <p><a href="kalkulacka.html" class="tlacitko">Spočítat</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- PATIČKA -->
+  <footer>
+    <p class="logo-pata">nuance.</p>
+    <p>Móda · Skincare · Styl<br>Brno, Česká republika</p>
+    <p>© 2026 nuance. – školní projekt · Fotky: Unsplash</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

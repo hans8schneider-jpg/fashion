@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nuance. | Kontakt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HLAVIČKA A MENU -->
+  <header>
+    <a href="index.html" id="logo">nuance.</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Domů</a></li>
+        <li><a href="moda.html">Móda</a></li>
+        <li><a href="skincare.html">Skincare</a></li>
+        <li><a href="kalkulacka.html">Kalkulačka</a></li>
+        <li><a href="kontakt.html" class="aktivni">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="dva-sloupce">
+      <img src="https://images.unsplash.com/photo-1517502166878-35c93a0072f0?w=1200&q=80&auto=format&fit=crop" alt="Bílá ramínka">
+      <div>
+        <p class="podnadpis">O nás</p>
+        <h1>Kontakt</h1>
+        <p>
+          nuance. vzniklo jako školní projekt o módě a péči o sebe.
+          Máš dotaz, tip na článek nebo spolupráci? <span class="zvyrazneni">Napiš nám.</span>
+        </p>
+        <p>
+          E-mail: hello@nuance.cz<br>
+          Instagram: @nuance.mag<br>
+          Brno, Česká republika
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <form>
+        <div class="pole">
+          <label class="popisek" for="kJmeno">Jméno</label>
+          <input type="text" id="kJmeno">
+        </div>
+
+        <div class="pole">
+          <label class="popisek" for="kEmail">E-mail</label>
+          <input type="email" id="kEmail">
+        </div>
+
+        <div class="pole">
+          <label class="popisek" for="zprava">Zpráva</label>
+          <textarea id="zprava" rows="5"></textarea>
+        </div>
+
+        <div class="pole">
+          <span class="popisek">Chceš odebírat newsletter?</span>
+          <input type="radio" name="news" id="newsAno"> <label for="newsAno">Ano</label>
+          <input type="radio" name="news" id="newsNe" checked> <label for="newsNe">Ne</label>
+        </div>
+
+        <div class="pole">
+          <input type="checkbox" id="souhlas"> <label for="souhlas">Souhlasím se zpracováním údajů</label>
+        </div>
+
+        <button type="button" class="tlacitko" onclick="odeslat()">Odeslat</button>
+      </form>
+
+      <p id="dekujeme"></p>
+    </section>
+  </main>
+
+
+  <!-- PATIČKA -->
+  <footer>
+    <p class="logo-pata">nuance.</p>
+    <p>Móda · Skincare · Styl<br>Brno, Česká republika</p>
+    <p>© 2026 nuance. – školní projekt · Fotky: Unsplash</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
