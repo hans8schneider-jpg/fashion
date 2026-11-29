@@ -101,30 +101,71 @@ section {
   color: #8a7a6a;
 }
 
-/* ----- HERO (velký obrázek nahoře) ----- */
+/* ----- HERO (titulní strana jako obálka magazínu) ----- */
 .hero {
-  position: relative;        /* kvůli textu přes obrázek */
+  display: flex;
+  min-height: 86vh;
+  background-color: #f1f0ec;
 }
 
 .hero img {
   display: block;
-  width: 100%;
-  height: 560px;
+  order: 2;                  /* fotka vpravo, text vlevo */
+  width: 52%;
+  min-height: 86vh;
   object-fit: cover;
+  object-position: center 30%;
 }
 
 .hero-text {
-  position: absolute;        /* text leží přímo na obrázku */
-  left: 50px;
-  bottom: 50px;
-  padding: 30px 40px;
-  background-color: rgba(255, 255, 255, 0.88);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 6%;
+}
+
+.hero-vydani {
+  margin: 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #8a7a6a;
 }
 
 .hero-text h1 {
-  font-size: 68px;
-  margin: 0;
-  line-height: 1.1;
+  font-size: 104px;
+  margin: 20px 0 30px;
+  line-height: 0.95;
+  letter-spacing: -1px;
+}
+
+.hero-text h1 em {
+  color: #9e1b1f;            /* rudá jako šaty na fotce */
+}
+
+.hero-titulky {
+  list-style: none;
+  margin: 0 0 25px;
+  padding: 0;
+  max-width: 380px;
+  border-top: 1px solid #d8d2ca;
+}
+
+.hero-titulky li {
+  padding: 12px 0;
+  border-bottom: 1px solid #d8d2ca;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 22px;
+}
+
+.hero-titulky span {
+  display: inline-block;
+  width: 40px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8a7a6a;
 }
 
 /* ----- KARTY ----- */
@@ -285,6 +326,174 @@ footer .logo-pata {
   color: white;
 }
 
+/* ----- MÓDA – úvod ----- */
+.uvod-moda h1 {
+  font-size: 96px;
+  line-height: 1;
+}
+
+.perex {
+  max-width: 640px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+/* ----- LOOKBOOK (galerie jako v magazínu) ----- */
+.lookbook {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 260px;
+  grid-auto-flow: dense;     /* zaplní mezery v mřížce */
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.look {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+}
+
+.look-velky {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.look-vysoky {
+  grid-row: span 2;
+}
+
+.look img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s;
+}
+
+.look:hover img {
+  transform: scale(1.05);
+}
+
+.look figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 18px 16px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+  color: white;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 19px;
+}
+
+.look figcaption span {
+  display: block;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* ----- CITÁT ----- */
+.citat {
+  padding: 80px 8%;
+  background-color: #2b2b2b;
+  color: white;
+  text-align: center;
+}
+
+.citat blockquote {
+  margin: 0 0 15px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 54px;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.citat .podnadpis {
+  color: #cfc8bf;
+}
+
+/* ----- ČASOVÁ OSA ----- */
+.casova-osa {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.moment {
+  flex: 1;
+  min-width: 180px;
+  padding-top: 18px;
+  border-top: 1px solid #2b2b2b;
+}
+
+.moment .rok {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 40px;
+  font-style: italic;
+  color: #9e1b1f;
+}
+
+.moment h3 {
+  margin: 5px 0;
+  font-size: 24px;
+}
+
+.moment p {
+  font-size: 14px;
+}
+
+/* ----- SLOVNÍČEK ----- */
+.slovnicek {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 50px;
+  margin: 30px 0 0;
+}
+
+.slovnicek div {
+  padding: 18px 0;
+  border-bottom: 1px solid #e6e1da;
+}
+
+.slovnicek dt {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 26px;
+}
+
+.slovnicek dd {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* ----- VĚDĚLI JSTE? ----- */
+.fakta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.fakt {
+  flex: 1;
+  min-width: 200px;
+  padding: 30px 25px;
+  background-color: white;
+  text-align: center;
+}
+
+.fakt .cislo {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 50px;
+  line-height: 1.1;
+}
+
 /* ----- MOBIL ----- */
 @media (max-width: 750px) {
   header {
@@ -296,8 +505,17 @@ footer .logo-pata {
     flex-wrap: wrap;
     justify-content: center;
   }
+  .hero {
+    flex-direction: column;
+  }
+  .hero img {
+    order: 0;
+    width: 100%;
+    min-height: 0;
+    height: 520px;
+  }
   .hero-text h1 {
-    font-size: 42px;
+    font-size: 60px;
   }
   .dva-sloupce {
     flex-direction: column;
@@ -307,9 +525,21 @@ footer .logo-pata {
     height: 400px;
   }
   .hero-text {
-    left: 20px;
-    right: 20px;
-    bottom: 20px;
+    padding: 40px 6%;
+  }
+  .uvod-moda h1 {
+    font-size: 60px;
+  }
+  .lookbook {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 200px;
+    gap: 10px;
+  }
+  .citat blockquote {
+    font-size: 36px;
+  }
+  .slovnicek {
+    grid-template-columns: 1fr;
   }
 }
 
