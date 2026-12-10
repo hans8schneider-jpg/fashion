@@ -104,25 +104,18 @@ section {
 /* ----- HERO (titulní strana jako obálka magazínu) ----- */
 .hero {
   display: flex;
-  min-height: 86vh;
   background-color: #f1f0ec;
 }
 
 .hero img {
-  display: block;
-  order: 2;                  /* fotka vpravo, text vlevo */
   width: 52%;
-  min-height: 86vh;
+  height: 760px;
   object-fit: cover;
-  object-position: center 30%;
 }
 
 .hero-text {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 60px 6%;
+  width: 48%;
+  padding: 80px 6%;
 }
 
 .hero-vydani {
@@ -433,26 +426,36 @@ footer .logo-pata {
 
 /* ----- SLOVNÍČEK ----- */
 .slovnicek {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 0 50px;
-  margin: 30px 0 0;
 }
 
-.slovnicek div {
-  padding: 18px 0;
+.pojem {
+  width: 45%;
   border-bottom: 1px solid #e6e1da;
 }
 
-.slovnicek dt {
-  font-family: "Cormorant Garamond", Georgia, serif;
+.pojem h3 {
+  margin: 18px 0 4px;
   font-size: 26px;
 }
 
-.slovnicek dd {
-  margin: 4px 0 0;
+.pojem p {
+  margin: 0 0 18px;
   font-size: 14px;
   color: #555555;
+}
+
+/* ----- ZA OBJEKTIVEM (článek) ----- */
+.clanek h3 {
+  margin: 25px 0 5px;
+  font-size: 26px;
+}
+
+.clanek .cislo-kroku {
+  font-style: italic;
+  color: #9e1b1f;
 }
 
 /* ----- VĚDĚLI JSTE? ----- */
@@ -492,10 +495,8 @@ footer .logo-pata {
     flex-direction: column;
   }
   .hero img {
-    order: 0;
     width: 100%;
-    min-height: 0;
-    height: 520px;
+    height: 450px;
   }
   .hero-text h1 {
     font-size: 60px;
@@ -522,8 +523,11 @@ footer .logo-pata {
   .citat blockquote {
     font-size: 36px;
   }
-  .slovnicek {
-    grid-template-columns: 1fr;
+  .hero-text {
+    width: 100%;
+  }
+  .pojem {
+    width: 100%;
   }
 }
 
